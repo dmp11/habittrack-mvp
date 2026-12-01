@@ -27,7 +27,7 @@
 
 | Вход | Список привычек | Статистика |
 | :---: | :---: | :---: |
-| <img src="docs/screenshots/login.png" alt="Вход в HabitTrack" width="230"> | <img src="docs/screenshots/habits.png" alt="Список привычек" width="340"> | <img src="docs/screenshots/stats.png" alt="Статистика привычек" width="250"> |
+| <img src="docs/screenshots/login-demo.png" alt="Вход в HabitTrack" width="230"> | <img src="docs/screenshots/habits-demo.png" alt="Список привычек" width="340"> | <img src="docs/screenshots/stats-demo.png" alt="Статистика привычек" width="250"> |
 | Регистрация и вход | Активные привычки, архив и отметки | Серия, процент выполнения и график |
 
 ## Решаемая задача

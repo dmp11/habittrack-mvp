@@ -13,11 +13,28 @@
   <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black" alt="React 19">
 </p>
 
+<p align="center">
+  <a href="https://habittrack-mvp-production.up.railway.app/"><strong>Открыть демо →</strong></a>
+</p>
+
 ## О проекте
 
 **HabitTrack** — минималистичный трекер привычек со статистикой. Это SPA на React + TypeScript и REST API на Node.js/Express, которые раздаются с одного домена. Интерфейс полностью на русском, спроектирован mobile-first и работает с часовым поясом пользователя.
 
 Приложение помогает пройти путь от «хочу завести привычку» до «вижу реальный прогресс»: создать привычку, отмечать выполнение каждый день, наблюдать серию и процент выполнения, получать напоминание в 18:00 и выгружать статистику в CSV.
+
+## Скриншоты
+
+<p align="center">
+  <img src="docs/screenshots/login.png" alt="Вход в HabitTrack" width="260">
+  <img src="docs/screenshots/habits.png" alt="Список привычек" width="560">
+</p>
+<p align="center"><em>Вход и список привычек</em></p>
+
+<p align="center">
+  <img src="docs/screenshots/stats.png" alt="Статистика привычек" width="720">
+</p>
+<p align="center"><em>Статистика: серия, процент выполнения, тепловая карта и график</em></p>
 
 ## Решаемая задача
 
@@ -147,7 +164,7 @@ flowchart TB
 │   ├── test/                   # интеграционные тесты
 │   ├── openapi.js              # OpenAPI-спецификация
 │   └── index.js                # точка входа
-├── docs/                       # wireframes и чек-лист тестирования
+├── docs/                       # wireframes, чек-лист тестирования и скриншоты
 ├── Logo/                       # исходные фирменные логотипы
 ├── TZ.txt                      # техническое задание
 ├── brandbook.txt               # правила фирменного стиля

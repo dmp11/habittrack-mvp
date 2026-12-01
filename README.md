@@ -25,16 +25,10 @@
 
 ## Скриншоты
 
-<p align="center">
-  <img src="docs/screenshots/login.png" alt="Вход в HabitTrack" width="260">
-  <img src="docs/screenshots/habits.png" alt="Список привычек" width="560">
-</p>
-<p align="center"><em>Вход и список привычек</em></p>
-
-<p align="center">
-  <img src="docs/screenshots/stats.png" alt="Статистика привычек" width="720">
-</p>
-<p align="center"><em>Статистика: серия, процент выполнения, тепловая карта и график</em></p>
+| Вход | Список привычек | Статистика |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/login.png" alt="Вход в HabitTrack" width="230"> | <img src="docs/screenshots/habits.png" alt="Список привычек" width="340"> | <img src="docs/screenshots/stats.png" alt="Статистика привычек" width="250"> |
+| Регистрация и вход | Активные привычки, архив и отметки | Серия, процент выполнения и график |
 
 ## Решаемая задача
 
